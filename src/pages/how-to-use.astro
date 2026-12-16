@@ -39,6 +39,27 @@ import { pageUrl, site } from "@/data/site";
         </ul>
       </section>
     </div>
+    <section id="troubleshoot" class="panel mt-6 rounded-lg p-6" aria-labelledby="troubleshoot-heading">
+      <p class="text-sm font-black uppercase tracking-[0.16em] text-volt">Troubleshooting</p>
+      <h2 id="troubleshoot-heading" class="mt-2 text-2xl font-black">If a Roblox music ID does not play</h2>
+      <ol class="mt-5 grid gap-4 text-sm leading-6 text-white/68 md:grid-cols-3">
+        <li>
+          <strong class="text-white">1. Check the experience.</strong>
+          Confirm that it has a boombox, radio, or music-ID input. Some experiences require a game pass or disable custom audio.
+        </li>
+        <li>
+          <strong class="text-white">2. Check the number.</strong>
+          Paste only the numeric ID. A BloxBGM candidate is a source-listed lead, not a promise that the asset currently plays.
+        </li>
+        <li>
+          <strong class="text-white">3. Separate the likely cause.</strong>
+          Try another ID in the same input. If neither plays, the experience or its permissions may be the issue; if one plays, mark the failed ID for recheck.
+        </li>
+      </ol>
+      <p class="mt-5 text-sm leading-6 text-white/62">
+        Ready to test another candidate? <a class="text-pulse underline" href="/codes/">Return to the searchable music ID table</a>.
+      </p>
+    </section>
   </main>
   <Footer />
 </BaseLayout>
